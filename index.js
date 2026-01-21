@@ -1,5 +1,5 @@
-function () {
-   
+function update() {
+    console.log(`OK`)
 
 }
 
